@@ -1,3 +1,4 @@
+package UC1;
 public class Contact {
     private String firstName;
     private String lastName;
